@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and uncomment/edit as needed.
+
+# region           = "ap-southeast-3"     # Jakarta
+# instance_type    = "t3.small"
+# ssh_allowed_cidr = "203.0.113.5/32"     # Override auto-detected operator IP
+# name_prefix      = "wg-lab"

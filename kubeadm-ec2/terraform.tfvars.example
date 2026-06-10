@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and edit.
+
+# region           = "ap-southeast-3"     # Jakarta
+# instance_type    = "t3.medium"          # If t3.small feels tight
+# ssh_allowed_cidr = "203.0.113.5/32"     # Override auto-detected operator IP
+# name_prefix      = "wg-k8s"
+# k8s_version      = "1.31"

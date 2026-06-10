@@ -1,0 +1,29 @@
+# Terraform
+**/.terraform/*
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Secrets / keys
+*.pem
+*.key
+*.pub
+id_rsa*
+*.p12
+*.pfx
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
